@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1754766852496,
+    "movieId": 2,
+    "movieName": "Con chó scam",
+    "roomId": 1,
+    "date": "2025-08-10",
+    "startTime": "02:14",
+    "endTime": "05:06",
+    "price": 40000
+  },
+  {
+    "id": 1754800162759,
+    "movieId": 1,
+    "movieName": "Nam thần Hà Đông",
+    "roomId": 2,
+    "date": "2025-08-13",
+    "startTime": "08:30",
+    "endTime": "10:30",
+    "price": 50000
+  },
+  {
+    "id": 1754856854395,
+    "movieId": 3,
+    "movieName": "Kudo Skibidi",
+    "roomId": 6,
+    "date": "2025-08-11",
+    "startTime": "08:15",
+    "endTime": "11:09",
+    "price": 55000
+  },
+  {
+    "id": 1754891280939,
+    "movieId": 7,
+    "movieName": "Bố Bách và các con",
+    "roomId": 6,
+    "date": "2025-08-12",
+    "startTime": "18:36",
+    "endTime": "19:12",
+    "price": 360000
+  },
+  {
+    "id": 1754894201548,
+    "movieId": 8,
+    "movieName": "Đôi bạn cùng tiến",
+    "roomId": 6,
+    "date": "2025-08-12",
+    "startTime": "10:36",
+    "endTime": "12:52",
+    "price": 36000
+  }
+]

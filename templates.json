@@ -1,0 +1,125 @@
+[
+  {
+    "id": 1,
+    "customerName": "Phạm Nguyễn Tùng Dương",
+    "movieId": 3,
+    "movieName": "Kudo Skibidi",
+    "roomId": 6,
+    "roomName": "B3",
+    "showtimeId": 1754856854395,
+    "startTime": "08:15",
+    "date": "2025-08-11",
+    "price": 165000,
+    "seats": [
+      "B3",
+      "B5",
+      "C3"
+    ],
+    "status": "đã giao dịch"
+  },
+  {
+    "id": 2,
+    "customerName": "Nguyễn Bách",
+    "movieId": 1,
+    "movieName": "Nam thần Hà Đông",
+    "roomId": 2,
+    "roomName": "A1",
+    "showtimeId": 1754800162759,
+    "startTime": "08:30",
+    "date": "2025-08-13",
+    "price": 150000,
+    "seats": [
+      "A13",
+      "A14",
+      "B14"
+    ],
+    "status": "chưa giao dịch"
+  },
+  {
+    "id": 3,
+    "customerName": "Đức Anh",
+    "movieId": 3,
+    "movieName": "Kudo Skibidi",
+    "roomId": 6,
+    "roomName": "B3",
+    "showtimeId": 1754856854395,
+    "startTime": "08:15",
+    "date": "2025-08-11",
+    "price": 110000,
+    "seats": [
+      "D5",
+      "D6"
+    ],
+    "status": "chưa giao dịch"
+  },
+  {
+    "id": 4,
+    "customerName": "Nhung",
+    "movieId": 1,
+    "movieName": "Nam thần Hà Đông",
+    "roomId": 2,
+    "roomName": "A1",
+    "showtimeId": 1754800162759,
+    "startTime": "08:30",
+    "date": "2025-08-13",
+    "price": 50000,
+    "seats": [
+      "C7"
+    ],
+    "status": "chưa giao dịch"
+  },
+  {
+    "id": 5,
+    "customerName": "duyhl",
+    "movieId": 2,
+    "movieName": "Con chó scam",
+    "roomId": 1,
+    "roomName": "A2",
+    "showtimeId": 1754766852496,
+    "startTime": "02:14",
+    "date": "2025-08-10",
+    "price": 40000,
+    "seats": [
+      "E4"
+    ],
+    "status": "chưa giao dịch"
+  },
+  {
+    "id": 6,
+    "customerName": "Phạm Nguyễn Tùng Dương",
+    "movieId": 7,
+    "movieName": "Bố Bách và các con",
+    "roomId": 6,
+    "roomName": "B3",
+    "showtimeId": 1754891280939,
+    "startTime": "18:36",
+    "date": "2025-08-12",
+    "price": 1080000,
+    "seats": [
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "status": "chưa giao dịch"
+  },
+  {
+    "id": 7,
+    "customerName": "Nhung",
+    "movieId": 8,
+    "movieName": "Đôi bạn cùng tiến",
+    "roomId": 6,
+    "roomName": "B3",
+    "showtimeId": 1754894201548,
+    "startTime": "10:36",
+    "date": "2025-08-12",
+    "price": 180000,
+    "seats": [
+      "C7",
+      "C8",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "status": "chưa giao dịch"
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "id": 2,
+    "name": "Con chó Scam",
+    "code": "BIT230127",
+    "poster": "Conchoscam.png",
+    "showCount": 780000,
+    "director": "Lê Trung Hoàng",
+    "actors": [
+      "Trần Mạnh Duy"
+    ],
+    "genre": "Lịch sử",
+    "duration": 178,
+    "language": "Tiếng Việt",
+    "type": "Phụ đề tiếng Việt",
+    "releaseDate": "2025-08-10",
+    "description": "bạn này scam mất củ 2 của đồng đội ae ạ =)))"
+  },
+  {
+    "id": 1,
+    "name": "Nam thần Hà Đông",
+    "code": "BIT230496",
+    "poster": "NamthanHaDong.png",
+    "showCount": 650000,
+    "director": "Nguyễn Khắc Tuấn Bách",
+    "actors": [
+      "Bùi Việt Anh",
+      "Nguyễn Trường Giang"
+    ],
+    "genre": "Tội phạm",
+    "duration": 120,
+    "language": "Tiếng Việt",
+    "type": "Phụ đề tiếng Việt",
+    "releaseDate": "2025-08-11",
+    "description": "chuyện bàn về 1 anh zai đẹp trai bằng cổ tay =)))"
+  },
+  {
+    "id": 3,
+    "name": "Kudo Skibidi",
+    "code": "BIT230047",
+    "poster": "KudoSkibidi.png",
+    "showCount": 700000,
+    "director": "Lê Đức Anh",
+    "actors": [
+      "Kudo Skibidi"
+    ],
+    "genre": "Chiến tranh",
+    "duration": 174,
+    "language": "Tiếng Anh",
+    "type": "Lồng tiếng",
+    "releaseDate": "2025-08-10",
+    "description": "anh chàng thám tử bị teo nhỏ ở 1 vài bộ phận"
+  },
+  {
+    "id": 7,
+    "name": "Bố Bách và các con",
+    "code": "BIT230308",
+    "poster": "boBachvacaccon.png",
+    "showCount": 1000000,
+    "director": "Tùng Dương",
+    "actors": [
+      "Bách",
+      "Hoàng Bò",
+      "Yảng"
+    ],
+    "genre": "Miền Tây",
+    "duration": 36,
+    "language": "Tiếng Anh",
+    "type": "Lồng tiếng",
+    "releaseDate": "2025-08-11",
+    "description": "bố Bách và con Hoàng bò và Yảng"
+  },
+  {
+    "id": 8,
+    "name": "Đôi bạn cùng tiến",
+    "code": "BIT230000",
+    "poster": "DoiBanCungTien.png",
+    "showCount": 500000,
+    "director": "Nhung ",
+    "actors": [
+      "Bùi Việt Anh",
+      "Dragon"
+    ],
+    "genre": "Hài",
+    "duration": 136,
+    "language": "Tiếng Việt",
+    "type": "Phụ đề tiếng Việt",
+    "releaseDate": "2025-08-12",
+    "description": "đôi bạn cùng tiến lên"
+  }
+]
